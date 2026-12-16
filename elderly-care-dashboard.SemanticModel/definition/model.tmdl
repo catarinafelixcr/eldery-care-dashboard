@@ -1,0 +1,21 @@
+model Model
+	culture: pt-PT
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-PT
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["daily_reminder","health_monitoring","safety_monitoring"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table daily_reminder
+ref table health_monitoring
+ref table safety_monitoring
+
+ref cultureInfo pt-PT
+

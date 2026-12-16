@@ -1,0 +1,130 @@
+table health_monitoring
+	lineageTag: ce4f8e9a-aff1-4388-947a-a3b70be1e9ab
+
+	column Device-ID/User-ID
+		dataType: string
+		lineageTag: c2ca420a-d1d0-442b-acfe-edd05916a66f
+		summarizeBy: none
+		sourceColumn: Device-ID/User-ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Timestamp
+		dataType: string
+		lineageTag: 3d29da54-4848-47b2-b7dd-6b6a4783b8ca
+		summarizeBy: none
+		sourceColumn: Timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Heart Rate'
+		dataType: int64
+		formatString: 0
+		lineageTag: da52cde6-0c6c-41ec-8257-a0672a476edc
+		summarizeBy: sum
+		sourceColumn: Heart Rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Heart Rate Below/Above Threshold (Yes/No)'
+		dataType: string
+		lineageTag: e1318cc3-4e56-4f8e-896a-8244710dde65
+		summarizeBy: none
+		sourceColumn: Heart Rate Below/Above Threshold (Yes/No)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Blood Pressure Below/Above Threshold (Yes/No)'
+		dataType: string
+		lineageTag: 28c91873-e3fe-446d-9d59-1d68a059303e
+		summarizeBy: none
+		sourceColumn: Blood Pressure Below/Above Threshold (Yes/No)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Glucose Levels'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a90150d-bb30-4abf-b2a8-2b85140c00b7
+		summarizeBy: sum
+		sourceColumn: Glucose Levels
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Glucose Levels Below/Above Threshold (Yes/No)'
+		dataType: string
+		lineageTag: 17f3a03f-3219-4c92-822f-5d62c93d7371
+		summarizeBy: none
+		sourceColumn: Glucose Levels Below/Above Threshold (Yes/No)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Oxygen Saturation (SpO₂%)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 544438b4-77a9-481e-9f3f-55b627827d52
+		summarizeBy: sum
+		sourceColumn: Oxygen Saturation (SpO₂%)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SpO₂ Below Threshold (Yes/No)'
+		dataType: string
+		lineageTag: 06ff91d2-7b0b-4f7a-bb40-be88b0b84f65
+		summarizeBy: none
+		sourceColumn: SpO₂ Below Threshold (Yes/No)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Alert Triggered (Yes/No)'
+		dataType: string
+		lineageTag: 5c144afb-dbac-4eea-aba2-0c2753bae65a
+		summarizeBy: none
+		sourceColumn: Alert Triggered (Yes/No)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Caregiver Notified (Yes/No)'
+		dataType: string
+		lineageTag: 24ecd8a8-e3a8-405a-b931-35eef85df762
+		summarizeBy: none
+		sourceColumn: Caregiver Notified (Yes/No)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Systolic (mmHg)'
+		dataType: int64
+		formatString: 0
+		lineageTag: fdda15c2-da5e-43ee-83c5-af7b6fa247d8
+		summarizeBy: sum
+		sourceColumn: Systolic (mmHg)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Diastolic (mmHg)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 10d538d4-2ea0-45d0-b74f-c6ef39dcf28c
+		summarizeBy: sum
+		sourceColumn: Diastolic (mmHg)
+
+		annotation SummarizationSetBy = Automatic
+
+	partition health_monitoring = m
+		mode: import
+		source =
+				let
+				    Origem = Csv.Document(File.Contents("C:\Users\catarinafelixcr\Desktop\projetos\eldery-care-dashboard\dataset\health_monitoring.csv"),[Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"Device-ID/User-ID", type text}, {"Timestamp", type text}, {"Heart Rate", Int64.Type}, {"Heart Rate Below/Above Threshold (Yes/No)", type text}, {"Blood Pressure", type text}, {"Blood Pressure Below/Above Threshold (Yes/No)", type text}, {"Glucose Levels", Int64.Type}, {"Glucose Levels Below/Above Threshold (Yes/No)", type text}, {"Oxygen Saturation (SpO₂%)", Int64.Type}, {"SpO₂ Below Threshold (Yes/No)", type text}, {"Alert Triggered (Yes/No)", type text}, {"Caregiver Notified (Yes/No)", type text}}),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Tipo Alterado","mmHg","",Replacer.ReplaceText,{"Blood Pressure"}),
+				    #"Dividir Coluna por Delimitador" = Table.SplitColumn(#"Valor Substituído", "Blood Pressure", Splitter.SplitTextByDelimiter("/", QuoteStyle.Csv), {"Blood Pressure.1", "Blood Pressure.2"}),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Dividir Coluna por Delimitador",{{"Blood Pressure.1", Int64.Type}, {"Blood Pressure.2", Int64.Type}}),
+				    #"Colunas com Nome Mudado" = Table.RenameColumns(#"Tipo Alterado1",{{"Blood Pressure.1", "Systolic (mmHg)"}, {"Blood Pressure.2", "Diastolic (mmHg)"}})
+				in
+				    #"Colunas com Nome Mudado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

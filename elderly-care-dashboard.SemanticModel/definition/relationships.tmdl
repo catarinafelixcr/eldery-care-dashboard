@@ -1,0 +1,12 @@
+relationship AutoDetected_7157011b-20d3-4cd1-8bee-6ff80e735307
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: health_monitoring.Device-ID/User-ID
+	toColumn: daily_reminder.Device-ID/User-ID
+
+relationship AutoDetected_02d59f7a-d539-486c-88d8-407359c1a5b9
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: safety_monitoring.Device-ID/User-ID
+	toColumn: daily_reminder.Device-ID/User-ID
+

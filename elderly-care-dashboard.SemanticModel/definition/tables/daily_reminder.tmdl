@@ -1,0 +1,69 @@
+table daily_reminder
+	lineageTag: c7848408-6bb2-4b23-afb1-034f9845edec
+
+	column Device-ID/User-ID
+		dataType: string
+		lineageTag: 42107aa2-9a4a-4e28-87a6-75ddcacfa6b7
+		summarizeBy: none
+		sourceColumn: Device-ID/User-ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Timestamp
+		dataType: string
+		lineageTag: 1e3f51e5-feff-4d7a-a5ad-29c234f2d26c
+		summarizeBy: none
+		sourceColumn: Timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Reminder Type'
+		dataType: string
+		lineageTag: ec90e206-0d5a-4f28-bafd-14b7ffc08709
+		summarizeBy: none
+		sourceColumn: Reminder Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Scheduled Time'
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 14705d5a-cd98-4596-be8a-612edcf6b1f2
+		summarizeBy: none
+		sourceColumn: Scheduled Time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Reminder Sent (Yes/No)'
+		dataType: string
+		lineageTag: fc02921b-5760-4687-b689-4ad3e71ebc82
+		summarizeBy: none
+		sourceColumn: Reminder Sent (Yes/No)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Acknowledged (Yes/No)'
+		dataType: string
+		lineageTag: 2134152c-5f73-42e8-9283-783df78eced7
+		summarizeBy: none
+		sourceColumn: Acknowledged (Yes/No)
+
+		annotation SummarizationSetBy = Automatic
+
+	partition daily_reminder = m
+		mode: import
+		source =
+				let
+				    Origem = Csv.Document(File.Contents("C:\Users\catarinafelixcr\Desktop\projetos\eldery-care-dashboard\dataset\daily_reminder.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"Device-ID/User-ID", type text}, {"Timestamp", type text}, {"Reminder Type", type text}, {"Scheduled Time", type time}, {"Reminder Sent (Yes/No)", type text}, {"Acknowledged (Yes/No)", type text}, {"", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{""})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+
