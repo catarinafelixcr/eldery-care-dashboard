@@ -1,11 +1,61 @@
 table health_monitoring
 	lineageTag: ce4f8e9a-aff1-4388-947a-a3b70be1e9ab
 
+	measure 'Alert Rate' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        COUNTROWS(health_monitoring),
+			        health_monitoring[Alert Triggered (Yes/No)] = "Yes"
+			    ),
+			    COUNTROWS(health_monitoring)
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: d0bd8552-4509-48a7-98da-74e1727af268
+
+	measure 'Heart Rate Out of Range' =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(health_monitoring), health_monitoring[Heart Rate Below/Above Threshold (Yes/No)] = "Yes"),
+			    COUNTROWS(health_monitoring)
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: f63a9e62-a011-4d16-8417-5b34db26a3fe
+
+	measure 'Glucose Out of Range' =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(health_monitoring), health_monitoring[Glucose Levels Below/Above Threshold (Yes/No)] = "Yes"),
+			    COUNTROWS(health_monitoring)
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 62d1d812-2ce9-458c-be66-ae2431284197
+
+	measure 'Oxygen Out of Range' =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(health_monitoring), health_monitoring[SpO₂ Below Threshold (Yes/No)] = "Yes"),
+			    COUNTROWS(health_monitoring)
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 43be80c4-cd94-4864-9a75-ab4e38e83e32
+
+	measure 'Blood Pressure Out of Range' =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(health_monitoring), health_monitoring[Blood Pressure Below/Above Threshold (Yes/No)] = "Yes"),
+			    COUNTROWS(health_monitoring)
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: dcc9fb43-8c16-44d4-9c63-9929d5623de0
+
 	column Device-ID/User-ID
 		dataType: string
 		lineageTag: c2ca420a-d1d0-442b-acfe-edd05916a66f
 		summarizeBy: none
 		sourceColumn: Device-ID/User-ID
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 

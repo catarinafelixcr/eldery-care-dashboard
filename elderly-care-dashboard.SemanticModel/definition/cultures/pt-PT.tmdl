@@ -1,2 +1,4354 @@
 cultureInfo pt-PT
 
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "daily_reminder": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "daily_reminder"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "daily reminder": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "daily_reminder": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "reminder": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "daily aide-mémoire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "aide-mémoire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "daily cue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "daily notice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "daily prompt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "daily recap": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "cue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "notice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "prompt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "recap": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "daily_reminder.deviceID_userID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "daily_reminder",
+			          "ConceptualProperty": "Device-ID/User-ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "device-ID/user-ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "device-ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device - ID user - ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user-ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device ID user ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device id user identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device id user identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device id user identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device-identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device-identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device-identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "daily_reminder.timestamp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "daily_reminder",
+			          "ConceptualProperty": "Timestamp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "timestamp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "daily_reminder.reminder_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "daily_reminder",
+			          "ConceptualProperty": "Reminder Type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "reminder type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "reminder category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "reminder genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "reminder manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "reminder variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "reminder brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "reminder class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "daily_reminder.scheduled_time": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "daily_reminder",
+			          "ConceptualProperty": "Scheduled Time"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "scheduled time": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "time": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "scheduled duration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "scheduled interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "scheduled moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "scheduled period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "scheduled timetable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "daily_reminder.reminder_sent_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "daily_reminder",
+			          "ConceptualProperty": "Reminder Sent (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "reminder sent (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "reminder sent": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "reminder sent (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "reminder sent ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "reminder sent ( aye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "reminder sent ( yea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "reminder sent ( right": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "reminder sent ( okay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.45
+			          }
+			        }
+			      ]
+			    },
+			    "daily_reminder.acknowledged_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "daily_reminder",
+			          "ConceptualProperty": "Acknowledged (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "acknowledged (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "acknowledged": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "acknowledged (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "acknowledged ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "acknowledged ( yes number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "acknowledged ( aye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "acknowledged ( yea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "acknowledged ( right": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "health monitoring": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "health_monitoring": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "monitoring": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "health nursing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "nursing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.deviceID_userID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Device-ID/User-ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "device-ID/user-ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "device-ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device - ID user - ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user-ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device ID user ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device id user identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device id user identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device id user identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device-identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device-identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device-identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.timestamp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Timestamp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "timestamp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.heart_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Heart Rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "heart rate": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rate": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "heart degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "heart frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "heart percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "heart ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "heart quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "heart amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.heart_rate_below_above_threshold_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Heart Rate Below/Above Threshold (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "heart rate below/above threshold (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "heart rate below/above threshold": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "heart rate below": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "above threshold (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "heart rate below above threshold ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "above brink (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "above onset (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "above inception (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "heart degree below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "heart frequency below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "heart percentage below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "heart ratio below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "heart quotient below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "above verge (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "threshold (yes": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.blood_pressure_below_above_threshold_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Blood Pressure Below/Above Threshold (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "blood pressure below/above threshold (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "blood pressure below/above threshold": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "blood pressure below": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "above threshold (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "blood pressure below above threshold ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "above brink (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "above onset (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "above inception (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "blood heaviness below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "blood compression below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "blood gravity below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "blood density below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "above verge (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "above edge (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "threshold (yes": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.glucose_level": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Glucose Levels"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "glucose level": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "glucose quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "glucose threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "glucose amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "glucose grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "glucose point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "glucose rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "glucose tier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.glucose_level_below_above_threshold_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Glucose Levels Below/Above Threshold (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "glucose level below/above threshold (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "glucose level below/above threshold": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "glucose level below": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "above threshold (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "glucose level below above threshold ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "glucose quantity below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "glucose threshold below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "glucose amount below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "glucose grade below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "glucose point below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "glucose rank below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "glucose tier below": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "above brink (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "above onset (yes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "threshold (yes": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.oxygen_saturation_SpO": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Oxygen Saturation (SpO₂%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "oxygen saturation (SpO₂%)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "oxygen saturation": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.SpO_below_threshold_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "SpO₂ Below Threshold (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "SpO₂ below threshold (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SpO₂ below threshold": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "SpO₂ below threshold (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "SpO ₂ below threshold ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.alert_triggered_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Alert Triggered (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "alert triggered (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "alert triggered": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "alert triggered (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "alert triggered ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "alert triggered ( aye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "alert triggered ( yea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "alert triggered ( right": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "alert triggered ( okay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.45
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.caregiver_notified_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Caregiver Notified (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "caregiver notified (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "caregiver notified": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "caregiver notified (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "caregiver notified ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "caregiver notified ( aye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "caregiver notified ( yea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "caregiver notified ( right": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "caregiver notified ( okay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.45
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.systolic_mmHg": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Systolic (mmHg)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "systolic (mmHg)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "systolic": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.diastolic_mmHg": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Diastolic (mmHg)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "diastolic (mmHg)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "diastolic": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "health_monitoring.alert_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "health_monitoring",
+			          "ConceptualProperty": "Alert Rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "alert rate": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rate": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "alert degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "alert frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "alert percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "alert ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "alert quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "alert amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "Readings with Alerts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "safety monitoring": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "safety_monitoring": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "monitoring": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "safety nursing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "nursing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring.deviceID_userID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Device-ID/User-ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "device-ID/user-ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "device-ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device - ID user - ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user-ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device ID user ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "user": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device id user identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device id user identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device id user identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "device-identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device-identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device-identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "user-identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "device identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring.timestamp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Timestamp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "timestamp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring.movement_activity": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Movement Activity"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "movement activity": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "activity": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "movement movement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "movement commotion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "movement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "commotion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "movement action": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "movement motion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "movement bustle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "action": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "motion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "bustle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring.fall_detected_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Fall Detected (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fall detected (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fall detected": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "fall detected (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "fall detected ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "fall detected ( aye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "fall detected ( yea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "fall detected ( right": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "fall detected ( okay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.45
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring.impact_force_level": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Impact Force Level"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "impact force level": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "force level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "impact force quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "impact force threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "force quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "force threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "impact force amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "impact force grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "impact force point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "impact force rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "impact force tier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring.postfall_inactivity_duration": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Post-Fall Inactivity Duration (Seconds)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "post-fall inactivity duration": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "post-fall inactivity duration (Seconds)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "post-fall inactivity duration (Second)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "post fall inactivity duration": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "duration": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "inactivity duration": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "fall inactivity duration": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "post fall inactivity duration (Seconds)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "post fall inactivity duration (Second)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "post-fall inactivity length": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "post-fall inactivity extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "post-fall inactivity interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "post fall inactivity length": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "post fall inactivity extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "post fall inactivity interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "fall inactivity length": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "fall inactivity extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "fall inactivity interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "post-fall inactivity period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "second"
+			      ]
+			    },
+			    "safety_monitoring.location": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Location"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "location": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "placement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "scene": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "venue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "address": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "place": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "position": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "setting": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "spot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring.alert_triggered_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Alert Triggered (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "alert triggered (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "alert triggered": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "alert triggered (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "alert triggered ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "alert triggered ( aye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "alert triggered ( yea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "alert triggered ( right": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "alert triggered ( okay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.45
+			          }
+			        }
+			      ]
+			    },
+			    "safety_monitoring.caregiver_notified_yes_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "safety_monitoring",
+			          "ConceptualProperty": "Caregiver Notified (Yes/No)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "caregiver notified (yes/no)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "caregiver notified": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "caregiver notified (yes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "caregiver notified ( yes no )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "no)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "number )": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "caregiver notified ( aye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "caregiver notified ( yea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "caregiver notified ( right": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "caregiver notified ( okay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.45
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "safety_monitoring_has_daily_reminder": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "daily_reminder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_daily_reminders"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_daily_reminder": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "daily_reminder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_daily_reminders"
+			        }
+			      ]
+			    },
+			    "daily_reminder_has_safety_monitoring": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "daily_reminders_have_safety_monitoring"
+			        }
+			      ]
+			    },
+			    "daily_reminder_has_health_monitoring": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "daily_reminders_have_health_monitoring"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_caregiver_notified_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.caregiver_notified_yes_no": {
+			          "Target": {
+			            "Entity": "safety_monitoring.caregiver_notified_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.caregiver_notified_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_caregiver_notified_yes_no"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_alert_triggered_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.alert_triggered_yes_no": {
+			          "Target": {
+			            "Entity": "safety_monitoring.alert_triggered_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.alert_triggered_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_alert_triggered_yes_no"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_location": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.location": {
+			          "Target": {
+			            "Entity": "safety_monitoring.location"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.location"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_locations"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_postfall_inactivity_duration": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.postfall_inactivity_duration": {
+			          "Target": {
+			            "Entity": "safety_monitoring.postfall_inactivity_duration"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.postfall_inactivity_duration"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_postfall_inactivity_durations"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_impact_force_level": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.impact_force_level": {
+			          "Target": {
+			            "Entity": "safety_monitoring.impact_force_level"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.impact_force_level"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_impact_force_levels"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_fall_detected_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.fall_detected_yes_no": {
+			          "Target": {
+			            "Entity": "safety_monitoring.fall_detected_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.fall_detected_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_fall_detected_yes_no"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_movement_activity": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.movement_activity": {
+			          "Target": {
+			            "Entity": "safety_monitoring.movement_activity"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.movement_activity"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_movement_activities"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_timestamp": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.timestamp": {
+			          "Target": {
+			            "Entity": "safety_monitoring.timestamp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.timestamp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_timestamps"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_has_deviceID_userID": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.deviceID_userID": {
+			          "Target": {
+			            "Entity": "safety_monitoring.deviceID_userID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Object": {
+			              "Role": "safety_monitoring.deviceID_userID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_have_deviceID_userID"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_alert_rate": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.alert_rate": {
+			          "Target": {
+			            "Entity": "health_monitoring.alert_rate"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.alert_rate"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_alert_rate"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_diastolic_mmHg": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.diastolic_mmHg": {
+			          "Target": {
+			            "Entity": "health_monitoring.diastolic_mmHg"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.diastolic_mmHg"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_diastolic_mmHg"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_systolic_mmHg": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.systolic_mmHg": {
+			          "Target": {
+			            "Entity": "health_monitoring.systolic_mmHg"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.systolic_mmHg"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_systolic_mmHg"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_caregiver_notified_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.caregiver_notified_yes_no": {
+			          "Target": {
+			            "Entity": "health_monitoring.caregiver_notified_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.caregiver_notified_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_caregiver_notified_yes_no"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_alert_triggered_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.alert_triggered_yes_no": {
+			          "Target": {
+			            "Entity": "health_monitoring.alert_triggered_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.alert_triggered_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_alert_triggered_yes_no"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_SpO_below_threshold_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.SpO_below_threshold_yes_no": {
+			          "Target": {
+			            "Entity": "health_monitoring.SpO_below_threshold_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.SpO_below_threshold_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_SpO_below_threshold_yes_no"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_oxygen_saturation_SpO": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.oxygen_saturation_SpO": {
+			          "Target": {
+			            "Entity": "health_monitoring.oxygen_saturation_SpO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.oxygen_saturation_SpO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_oxygen_saturation_SpO"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_glucose_level_below_above_threshold_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.glucose_level_below_above_threshold_yes_no": {
+			          "Target": {
+			            "Entity": "health_monitoring.glucose_level_below_above_threshold_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.glucose_level_below_above_threshold_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_glucose_level_below_above_threshold_yes_no"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Prepositions": [
+			              {
+			                "above": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "health_monitoring.glucose_level_below_above_threshold_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_are_above_glucose_level_below_above_threshold_yes_no"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_glucose_level": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.glucose_level": {
+			          "Target": {
+			            "Entity": "health_monitoring.glucose_level"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.glucose_level"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_glucose_levels"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_blood_pressure_below_above_threshold_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.blood_pressure_below_above_threshold_yes_no": {
+			          "Target": {
+			            "Entity": "health_monitoring.blood_pressure_below_above_threshold_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.blood_pressure_below_above_threshold_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_blood_pressure_below_above_threshold_yes_no"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Prepositions": [
+			              {
+			                "above": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "health_monitoring.blood_pressure_below_above_threshold_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_are_above_blood_pressure_below_above_threshold_yes_no"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_heart_rate_below_above_threshold_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.heart_rate_below_above_threshold_yes_no": {
+			          "Target": {
+			            "Entity": "health_monitoring.heart_rate_below_above_threshold_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.heart_rate_below_above_threshold_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_heart_rate_below_above_threshold_yes_no"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Prepositions": [
+			              {
+			                "above": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "health_monitoring.heart_rate_below_above_threshold_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_are_above_heart_rate_below_above_threshold_yes_no"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_heart_rate": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.heart_rate": {
+			          "Target": {
+			            "Entity": "health_monitoring.heart_rate"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.heart_rate"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_heart_rates"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_timestamp": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.timestamp": {
+			          "Target": {
+			            "Entity": "health_monitoring.timestamp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.timestamp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_timestamps"
+			        }
+			      ]
+			    },
+			    "health_monitoring_has_deviceID_userID": {
+			      "Binding": {
+			        "ConceptualEntity": "health_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "health_monitoring": {
+			          "Target": {
+			            "Entity": "health_monitoring"
+			          }
+			        },
+			        "health_monitoring.deviceID_userID": {
+			          "Target": {
+			            "Entity": "health_monitoring.deviceID_userID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "health_monitoring"
+			            },
+			            "Object": {
+			              "Role": "health_monitoring.deviceID_userID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "health_monitoring_have_deviceID_userID"
+			        }
+			      ]
+			    },
+			    "daily_reminder_has_acknowledged_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "daily_reminder.acknowledged_yes_no": {
+			          "Target": {
+			            "Entity": "daily_reminder.acknowledged_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Object": {
+			              "Role": "daily_reminder.acknowledged_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "daily_reminders_have_acknowledged_yes_no"
+			        }
+			      ]
+			    },
+			    "daily_reminder_has_reminder_sent_yes_no": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "daily_reminder.reminder_sent_yes_no": {
+			          "Target": {
+			            "Entity": "daily_reminder.reminder_sent_yes_no"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Object": {
+			              "Role": "daily_reminder.reminder_sent_yes_no"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "daily_reminders_have_reminder_sent_yes_no"
+			        }
+			      ]
+			    },
+			    "daily_reminder_has_scheduled_time": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "daily_reminder.scheduled_time": {
+			          "Target": {
+			            "Entity": "daily_reminder.scheduled_time"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Object": {
+			              "Role": "daily_reminder.scheduled_time"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "daily_reminders_have_scheduled_times"
+			        }
+			      ]
+			    },
+			    "daily_reminder_has_reminder_type": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "daily_reminder.reminder_type": {
+			          "Target": {
+			            "Entity": "daily_reminder.reminder_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Object": {
+			              "Role": "daily_reminder.reminder_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "daily_reminders_have_reminder_types"
+			        }
+			      ]
+			    },
+			    "daily_reminder_has_timestamp": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "daily_reminder.timestamp": {
+			          "Target": {
+			            "Entity": "daily_reminder.timestamp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Object": {
+			              "Role": "daily_reminder.timestamp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "daily_reminders_have_timestamps"
+			        }
+			      ]
+			    },
+			    "daily_reminder_has_deviceID_userID": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "daily_reminder.deviceID_userID": {
+			          "Target": {
+			            "Entity": "daily_reminder.deviceID_userID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Object": {
+			              "Role": "daily_reminder.deviceID_userID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "daily_reminders_have_deviceID_userID"
+			        }
+			      ]
+			    },
+			    "safety_monitoring_in_location": {
+			      "Binding": {
+			        "ConceptualEntity": "safety_monitoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "safety_monitoring": {
+			          "Target": {
+			            "Entity": "safety_monitoring"
+			          }
+			        },
+			        "safety_monitoring.location": {
+			          "Target": {
+			            "Entity": "safety_monitoring.location"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "safety_monitoring.location"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "safety_monitoring"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "safety_monitoring.location"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "safety_monitoring_are_in_locations"
+			        }
+			      ]
+			    },
+			    "daily_reminder_is_scheduled_on_scheduled_time": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        },
+			        "daily_reminder.scheduled_time": {
+			          "Target": {
+			            "Entity": "daily_reminder.scheduled_time"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "daily_reminder.scheduled_time"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "schedule": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "daily_reminder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "daily_reminders_are_scheduled_on_scheduled_times"
+			        }
+			      ]
+			    },
+			    "daily_reminder_remind": {
+			      "Binding": {
+			        "ConceptualEntity": "daily_reminder"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "daily_reminder": {
+			          "Target": {
+			            "Entity": "daily_reminder"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "daily_reminder"
+			            },
+			            "Verbs": [
+			              {
+			                "remind": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ]
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "daily_reminders_remind"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

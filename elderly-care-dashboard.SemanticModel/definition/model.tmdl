@@ -16,6 +16,7 @@ annotation PBI_ProTooling = ["DevMode"]
 ref table daily_reminder
 ref table health_monitoring
 ref table safety_monitoring
+ref table 'Vital Signs'
 
 ref cultureInfo pt-PT
 

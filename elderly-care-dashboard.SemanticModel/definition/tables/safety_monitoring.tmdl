@@ -1,6 +1,15 @@
 table safety_monitoring
 	lineageTag: bae1a4dc-6a40-4afe-af38-08a46c56d003
 
+	measure 'Falls Detected' = CALCULATE(COUNTROWS(safety_monitoring), safety_monitoring[Fall Detected (Yes/No)] = "Yes")
+		formatString: #,0
+
+	measure 'Avg Inactivity After Fall (min)' = DIVIDE(CALCULATE(AVERAGE(safety_monitoring[Post-Fall Inactivity Duration (Seconds)]), safety_monitoring[Fall Detected (Yes/No)] = "Yes"), 60)
+		formatString: 0.0 "min"
+
+	measure 'Fall Rate' = DIVIDE([Falls Detected], COUNTROWS(safety_monitoring))
+		formatString: 0.0%;-0.0%;0.0%
+
 	column Device-ID/User-ID
 		dataType: string
 		lineageTag: 6e2e6ee3-50e6-4531-8e68-2dd6b3ff649a

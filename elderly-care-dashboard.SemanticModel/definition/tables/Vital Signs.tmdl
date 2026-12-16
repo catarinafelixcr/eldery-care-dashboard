@@ -1,0 +1,30 @@
+table 'Vital Signs'
+	lineageTag: f3743608-9d48-4fbd-804f-a5a5bced8a8b
+
+	measure 'Out of Range %' = SWITCH(SELECTEDVALUE('Vital Signs'[Vital Sign]), "Blood Pressure", [Blood Pressure Out of Range], "Heart Rate", [Heart Rate Out of Range], "Glucose", [Glucose Out of Range], "Oxygen", [Oxygen Out of Range])
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 0f14be25-816e-4119-9347-949ae45d1a66
+
+	column 'Vital Sign'
+		lineageTag: f8271d00-9de1-4026-8c3e-9fad21c6f794
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Vital Sign]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order
+		formatString: 0
+		lineageTag: 635d4bcb-977e-4aa5-b525-d4c244fe7145
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Order]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Vital Signs' = calculated
+		mode: import
+		source = DATATABLE("Vital Sign", STRING, "Order", INTEGER, {{"Blood Pressure", 1}, {"Heart Rate", 2}, {"Glucose", 3}, {"Oxygen", 4}})
+
+	annotation PBI_Id = 83f6033bba54423fbf9dedd063614eb7
+

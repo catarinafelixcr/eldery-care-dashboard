@@ -1,6 +1,9 @@
 table daily_reminder
 	lineageTag: c7848408-6bb2-4b23-afb1-034f9845edec
 
+	measure 'Reminders Ignored %' = DIVIDE(CALCULATE(COUNTROWS(daily_reminder), daily_reminder[Reminder Sent (Yes/No)] = "Yes", daily_reminder[Acknowledged (Yes/No)] = "No"), CALCULATE(COUNTROWS(daily_reminder), daily_reminder[Reminder Sent (Yes/No)] = "Yes"))
+		formatString: 0.0%;-0.0%;0.0%
+
 	column Device-ID/User-ID
 		dataType: string
 		lineageTag: 42107aa2-9a4a-4e28-87a6-75ddcacfa6b7
