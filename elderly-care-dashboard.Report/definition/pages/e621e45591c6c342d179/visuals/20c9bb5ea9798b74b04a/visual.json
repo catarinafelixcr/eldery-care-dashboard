@@ -21,9 +21,9 @@
                   {
                     "value": "Elderly Care Monitoring",
                     "textStyle": {
+                      "fontWeight": "bold",
                       "fontFamily": "Arial",
                       "fontSize": "28pt",
-                      "fontWeight": "bold",
                       "color": "#252423"
                     }
                   }
@@ -32,11 +32,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Health, safety and daily reminder data from 10,000 home-monitoring devices  ·  January 2025",
+                    "value": "10,000 home-monitoring devices, January 2025",
                     "textStyle": {
                       "fontFamily": "Arial",
                       "fontSize": "13pt",
-                      "color": "#6B6560"
+                      "color": "#6b6560"
                     }
                   }
                 ]
