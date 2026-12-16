@@ -1,0 +1,12 @@
+# Power BI Project (.pbip) local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Old binary format, use .pbip instead
+*.pbix
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
